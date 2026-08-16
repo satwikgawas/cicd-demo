@@ -11,10 +11,20 @@ jobs:
     steps:
       - uses:  actions/checkout@v6
 
-      - name: My First Step
-        run: 
+      - name: Initialize Repo
+        run: |
           echo "These is demo of CICD Pipline demo"
           uname -a
+
+      - name: Check the docker installation
+        run: |
+          docker
+          docker images
+
+      - name: Run docker container
+        run: |
+          docker run hello-world
+          
           
         
         
